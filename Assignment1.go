@@ -2,7 +2,7 @@
  * @author Marco Cantusci
  * @verion 1.0.0
  * @date 2025-11-14
- * @fileoverview Rounding specific numbers
+ * @fileoverview Rounding specific numbers.
  */
 
 package main
@@ -23,7 +23,7 @@ func main() {
 
 	// round number 3(18.5146)
 	fmt.Printf("%6.1f\n", number3)
-	
+
 	// round number 4(125.496)
 	fmt.Printf("%3.1f\n", number4)
 
